@@ -10,4 +10,4 @@
 
 # Superset
 
-# Apache Airflow (Advanced)
+# Airflow (Advanced)
